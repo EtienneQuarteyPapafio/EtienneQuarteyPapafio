@@ -1,4 +1,4 @@
-### Hi there, I'm Etienne, Junior SOC / Reverse Engineer / Malware Analyst👋
+### Hi there, I'm Etienne, Junior Vulnerability Researcher / Reverse Engineer / Malware Analyst👋
 
 - :star_struck:	Interested in:
 ![Red Teaming](https://img.shields.io/badge/-Blue_Teaming-blue)
